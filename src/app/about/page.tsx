@@ -234,6 +234,32 @@ export default function About() {
                         ),
                       )}
                     </Column>
+                    {experience.certificate && (
+                      <Row paddingTop="m" paddingLeft="40">
+                        <Row
+                          fitWidth
+                          border="brand-alpha-medium"
+                          background="brand-alpha-weak"
+                          radius="full"
+                          padding="4"
+                          gap="8"
+                          vertical="center"
+                          style={{
+                            backdropFilter: "blur(var(--static-space-1))",
+                          }}
+                        >
+                          <Icon paddingLeft="12" name="document" onBackground="brand-weak" />
+                          <Row paddingX="8">{experience.certificate.label}</Row>
+                          <IconButton
+                            href={experience.certificate.file}
+                            download
+                            data-border="rounded"
+                            variant="secondary"
+                            icon="chevronRight"
+                          />
+                        </Row>
+                      </Row>
+                    )}
                     {experience.images && experience.images.length > 0 && (
                       <Row fillWidth paddingTop="m" paddingLeft="40" gap="12" wrap>
                         {experience.images.map((image, index) => (
@@ -269,9 +295,21 @@ export default function About() {
               <Column fillWidth gap="l" marginBottom="40">
                 {about.studies.institutions.map((institution, index) => (
                   <Column key={`${institution.name}-${index}`} fillWidth gap="4">
-                    <Text id={institution.name} variant="heading-strong-l">
-                      {institution.name}
-                    </Text>
+                    <Row fillWidth horizontal="between" vertical="end" marginBottom="4">
+                      <Text id={institution.name} variant="heading-strong-l">
+                        {institution.name}
+                      </Text>
+                      {institution.timeframe && (
+                        <Text variant="heading-default-xs" onBackground="neutral-weak">
+                          {institution.timeframe}
+                        </Text>
+                      )}
+                    </Row>
+                    {institution.role && (
+                      <Text variant="body-default-s" onBackground="brand-weak">
+                        {institution.role}
+                      </Text>
+                    )}
                     <Text variant="heading-default-xs" onBackground="neutral-weak">
                       {institution.description}
                     </Text>

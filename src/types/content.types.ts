@@ -152,6 +152,13 @@ export interface About extends BasePageConfig {
       role: string;
       /** Achievements at the company */
       achievements: React.ReactNode[];
+      /** Optional certificate download config */
+      certificate?: {
+        /** Button label for certificate download */
+        label: string;
+        /** Public file path for the certificate PDF */
+        file: `/documents/${string}` | string;
+      };
       /** Images related to the experience */
       images?: Array<{
         /** Image source path */
@@ -175,6 +182,10 @@ export interface About extends BasePageConfig {
     institutions: Array<{
       /** Institution name */
       name: string;
+      /** Time period of study */
+      timeframe?: string;
+      /** Study track, degree, or role */
+      role?: string;
       /** Description of studies */
       description: React.ReactNode;
     }>;

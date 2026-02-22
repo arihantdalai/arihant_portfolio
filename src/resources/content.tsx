@@ -5,11 +5,11 @@ const person: Person = {
   firstName: "Arihant",
   lastName: "Dalai",
   name: `Arihant Dalai`,
-  role: "Design Engineer",
+  role: "Software Engineer | Cybersecurity Enthusiast",
   avatar: "/images/arihant.jpg",
   email: "arihantdalai05@gmail.com",
   location: "Asia/Kolkata", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Hindi", "Telugu"], // optional: Leave the array empty if you don't want to display languages
+  languages: ["English", "Hindi", "Telugu", "Odia"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter: Newsletter = {
@@ -116,7 +116,7 @@ const about: About = {
       {
         company: "Innova Solutions | Hyderabad, India",
         timeframe: "June 2025 - July 2025",
-        role: "Software Developer Internship",
+        role: "On-Site : Software Developer Internship",
         achievements: [
           <>
             Developed and maintained backend services using RESTful APIs.
@@ -134,6 +134,10 @@ const about: About = {
             Collaborated with senior developers in agile development cycles to deliver production-ready features.
           </>,
         ],
+        certificate: {
+          label: "Download Experience Certificate",
+          file: "/documents/innova-solutions-experience-certificate.pdf",
+        },
         images: [
           // optional: leave the array empty if you don't want to display images
           {
@@ -166,19 +170,68 @@ const about: About = {
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "Maestrominds | Chennai, India",
+        timeframe: "March 2025",
+        role: "Remote : Software Developer Internship",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            Contributed to web application development using modern web engineering practices.
           </>,
+
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            Assisted in software design, architecture planning, and feature implementation.
           </>,
+
+          <>
+            Participated in requirement analysis and translated business needs into technical solutions.
+          </>,
+
+          <>
+            Improved UI/UX functionality and optimized front-end performance.
+          </>,
+
+          <>
+            Collaborated remotely with the development team using version control and project management tools.
+          </>,
+          
         ],
+        certificate: {
+          label: "Download Internship Certificate",
+          file: "/documents/maestrominds-experience-certificate.pdf",
+        },
+        images: [],
+      },
+
+      {
+        company: "Google Developers Group | IFHE - Hyderabad, India",
+        timeframe: "November 2024- December 2025",
+        role: "On-Site : Lead Member of Technical Staff",
+        achievements: [
+          <>
+            Led technical initiatives and coordinated development activities within the community.
+          </>,
+
+          <>
+            Organized and contributed to technical workshops, coding sessions, and knowledge-sharing events.
+          </>,
+
+          <>
+            Mentored junior developers in modern development practices and Google technologies.
+          </>,
+
+          <>
+            Collaborated with cross-functional teams to plan and execute community-driven tech projects.
+          </>,
+
+          <>
+            Contributed to documentation and technical resources to improve member onboarding and engagement.
+          </>,
+          
+        ],
+        certificate: {
+          label: "Download Joining Certificate",
+          file: "/documents/GDG-experience-certificate.pdf",
+        },
         images: [],
       },
     ],
@@ -188,12 +241,16 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "Sanskriti International School",
+        timeframe: "August 2021- May 2023",
+        role: "Hyderabad, India",
+        description: <>Studied MPC.</>,
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "ICFAI University",
+        timeframe: "August 2023- May 2027",
+        role: "Hyderabad, India",
+        description: <>Studying B.Tech in Computer Science - AI.</>,
       },
     ],
   },
