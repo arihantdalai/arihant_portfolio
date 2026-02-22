@@ -6,7 +6,7 @@ const person: Person = {
   lastName: "Dalai",
   name: `Arihant Dalai`,
   role: "Design Engineer",
-  avatar: "/images/avatar.jpg",
+  avatar: "/images/arihant.jpg",
   email: "arihantdalai05@gmail.com",
   location: "Asia/Kolkata", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
   languages: ["English", "Hindi", "Telugu"], // optional: Leave the array empty if you don't want to display languages
@@ -102,9 +102,10 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        As I pursue my Bachelor’s degree in Computer Science at ICFAI University,
+        I am passionate about developing expertise in protecting digital infrastructures and defending
+        against cyber threats. My academic journey has equipped me with a solid
+        foundation in risk management, threat analysis, and network security.
       </>
     ),
   },
@@ -113,24 +114,52 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "Innova Solutions | Hyderabad, India",
+        timeframe: "June 2025 - July 2025",
+        role: "Software Developer Internship",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+            Developed and maintained backend services using RESTful APIs.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            Worked with MongoDB for database design, optimization, and data management.
+          </>,
+          <>
+            Deployed and managed applications on Azure Virtual Machines.
+          </>,
+          <>
+            Assisted in debugging, performance tuning, and improving application reliability.
+          </>,
+           <>
+            Collaborated with senior developers in agile development cycles to deliver production-ready features.
           </>,
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
           {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
+            src: "/images/projects/project-01/innova4.jpeg",
+            alt: "Innova Solutions Internship",
+            width: 16,
+            height: 9,
+          },
+
+          {
+            src: "/images/projects/project-01/innova1.jpeg",
+            alt: "Innova Solutions Internship",
+            width: 16,
+            height: 9,
+          },
+
+          {
+            src: "/images/projects/project-01/innova2.jpeg",
+            alt: "Innova Solutions Internship",
+            width: 16,
+            height: 9,
+          },
+
+          {
+            src: "/images/projects/project-01/innova3.jpeg",
+            alt: "Innova Solutions Internship",
             width: 16,
             height: 9,
           },
