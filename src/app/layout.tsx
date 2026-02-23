@@ -14,6 +14,7 @@ import {
   SpacingToken,
 } from "@once-ui-system/core";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { Analytics } from "@vercel/analytics/next";
 import { Footer, Header, RouteGuard, Providers } from "@/components";
 import { baseURL, effects, fonts, style, dataStyle, home } from "@/resources";
 
@@ -165,6 +166,7 @@ export default async function RootLayout({
           </Flex>
           <Footer />
           <SpeedInsights />
+          <Analytics />
         </Column>
       </Providers>
     </Flex>
