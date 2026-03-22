@@ -1,0 +1,31 @@
+---
+title: "Wireless Deauthentication Detection Dashboard: Real-Time WiFi IDS"
+summary: "A quick breakdown of my Linux-based wireless intrusion detection dashboard that detects 802.11 deauthentication and disassociation activity in real time."
+publishedAt: "2026-03-22"
+image: "/images/projects/wireless-deauth/gui-dashboard.png"
+tag: "Project Update"
+---
+
+## Overview
+
+I built a practical wireless IDS project to monitor suspicious WiFi disconnect behavior in real time. The system captures 802.11 management frames, detects deauthentication and disassociation patterns, and visualizes activity in a live dashboard.
+
+## What I Implemented
+
+- Packet capture and parsing for `Dot11Deauth` and `Dot11Disas` frames
+- Sliding-window anomaly logic to detect repeated disconnect patterns
+- Attacker and affected-client correlation for better incident context
+- Live monitoring interface using Tkinter and Matplotlib
+- Log persistence in text and JSONL formats for forensic review
+
+## Validation Approach
+
+- Enabled monitor mode with Aircrack-ng tools on Ubuntu
+- Triggered controlled disconnect/reconnect behavior for test clients
+- Verified single-event and burst-event detection paths
+- Confirmed threshold-based alert escalation and dashboard updates
+
+## Explore the Full Project
+
+- Project page: [Wireless Deauthentication Detection Dashboard](/work/wireless-deauthentication-detection-dashboard)
+- GitHub: [Wireless-Deauthentication-Detection-Dashboard](https://github.com/arihantdalai/Wireless-Deauthentication-Detection-Dashboard)
