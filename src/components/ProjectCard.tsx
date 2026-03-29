@@ -23,6 +23,7 @@ interface ProjectCardProps {
   authorName?: string;
   publishedAt?: string;
   link: string;
+  uniformHeight?: boolean;
 }
 
 export const ProjectCard: React.FC<ProjectCardProps> = ({
@@ -35,6 +36,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
   authorName,
   publishedAt,
   link,
+  uniformHeight = false,
 }) => {
   const router = useRouter();
 
@@ -77,7 +79,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
       onClick={handleCardClick}
       onKeyDown={handleCardKeyDown}
       aria-label={title ? `Open ${title}` : "Open project"}
-      style={{ cursor: "pointer" }}
+      style={{ cursor: "pointer", height: uniformHeight ? "100%" : undefined }}
     >
       <Card
         fillWidth
@@ -87,9 +89,22 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
         radius="l"
         padding="8"
         shadow="s"
-        style={{ backdropFilter: "blur(var(--static-space-1))" }}
+        style={{
+          backdropFilter: "blur(var(--static-space-1))",
+          height: uniformHeight ? "100%" : undefined,
+        }}
       >
-        <Column fillWidth paddingX="l" paddingTop="8" paddingBottom="20" gap="20">
+        <Column
+          fillWidth
+          paddingX="l"
+          paddingTop="8"
+          paddingBottom="20"
+          gap="20"
+          style={{
+            minHeight: uniformHeight ? "18rem" : undefined,
+            height: uniformHeight ? "100%" : undefined,
+          }}
+        >
           {(avatars?.length > 0 || authorName || publishedAt) && (
             <Row gap="24" vertical="center" wrap>
               {(avatars?.length > 0 || authorName) && (
@@ -106,16 +121,36 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
             </Row>
           )}
           {title && (
-            <Heading as={titleAs} wrap="balance" variant="heading-strong-l">
+            <Heading
+              as={titleAs}
+              wrap="balance"
+              variant="heading-strong-l"
+              style={{
+                display: uniformHeight ? "-webkit-box" : undefined,
+                WebkitLineClamp: uniformHeight ? 2 : undefined,
+                WebkitBoxOrient: uniformHeight ? "vertical" : undefined,
+                overflow: uniformHeight ? "hidden" : undefined,
+              }}
+            >
               {title}
             </Heading>
           )}
           {description?.trim() && (
-            <Text wrap="balance" variant="body-default-s" onBackground="neutral-weak">
+            <Text
+              wrap="balance"
+              variant="body-default-s"
+              onBackground="neutral-weak"
+              style={{
+                display: uniformHeight ? "-webkit-box" : undefined,
+                WebkitLineClamp: uniformHeight ? 3 : undefined,
+                WebkitBoxOrient: uniformHeight ? "vertical" : undefined,
+                overflow: uniformHeight ? "hidden" : undefined,
+              }}
+            >
               {description}
             </Text>
           )}
-          <Flex gap="24" wrap>
+          <Flex gap="24" wrap style={{ marginTop: uniformHeight ? "auto" : undefined }}>
             {content?.trim() && (
               <SmartLink
                 suffixIcon="arrowRight"

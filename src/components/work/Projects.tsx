@@ -5,9 +5,10 @@ import { ProjectCard } from "@/components";
 interface ProjectsProps {
   range?: [number, number?];
   exclude?: string[];
+  uniformCards?: boolean;
 }
 
-export function Projects({ range, exclude }: ProjectsProps) {
+export function Projects({ range, exclude, uniformCards = false }: ProjectsProps) {
   let allProjects = getPosts(["src", "app", "work", "projects"]);
 
   // Exclude by slug (exact match)
@@ -38,6 +39,7 @@ export function Projects({ range, exclude }: ProjectsProps) {
           authorName={post.metadata.team?.[0]?.name}
           publishedAt={post.metadata.publishedAt}
           link={post.metadata.link || ""}
+          uniformHeight={uniformCards}
         />
       ))}
     </Column>

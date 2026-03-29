@@ -49,12 +49,13 @@ const home: Home = {
   headline: <>Arihant Dalai</>,
   subline: (
     <>
-      Arihant Dalai - Developer, Tech Enthusiast, and Computer Science student at{" "}
+      I am a Tech enthusiast, and Computer Science student at{" "}
       <Text as="span" size="xl" weight="strong">
         ICFAI University
       </Text>
-      , focused on cybersecurity and software development. <br />I build practical projects
-      in threat detection, secure systems, and full-stack engineering.
+      , with a strong focus on cybersecurity and software development. <br />I build
+      practical, real-world projects in threat detection, secure systems, and full-stack
+      engineering to solve meaningful problems.
     </>
   ),
 };

@@ -120,7 +120,7 @@ export default function Home() {
               </Heading>
             </Row>
             <Row flex={3} fillWidth>
-              <Projects range={[1, 2]} />
+              <Projects range={[1, 2]} uniformCards />
             </Row>
           </Row>
         </Column>
