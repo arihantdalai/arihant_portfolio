@@ -43,7 +43,7 @@
   ],
   "redirects": [
     {
-      "source": "/api/rss",
+      "source": "/api/rss/",
       "destination": "/feed.xml",
       "permanent": false
     }
