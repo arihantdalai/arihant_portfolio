@@ -1,56 +1,22 @@
-# Arihant Dalai Portfolio
+# Arihant Dalai · Portfolio 2.0V
 
-Personal portfolio website for Arihant Dalai, featuring projects, blog posts, and an about page built with Next.js, Once UI, and MDX.
+Open `site/index.html` after extracting the complete ZIP. The portfolio has no build step,
+package install, environment variables, trackers, or backend. Fonts, photos and the PDF documents
+are bundled. The project repository links open GitHub and need an internet connection.
 
-## Getting Started
+## Vercel cutover
 
-1. Clone the repository
-```bash
-git clone https://github.com/arihantdalai/arihant_portfolio.git
-```
+1. Keep the current production deployment and its Git commit as your rollback point.
+2. Import or open the GitHub project in Vercel and deploy the `portfolio-2.0v` branch as a Preview.
+   The included `vercel.json` serves `site/` directly and keeps directory URLs consistent.
+   If setting it up in the dashboard, use the **Other** framework preset with no build command.
+3. On that Vercel Preview URL, check Home, About, Work, Writing, Contact, the résumé PDF,
+   one older Work URL and one older Blog URL. Check a nonexistent path returns HTTP 404
+   and confirm the scroll animations in a mobile browser, ideally Safari on an iPhone.
+4. After signing off on the preview, merge the release branch or promote the inspected deployment
+   to the existing custom domain. If the release misbehaves, restore the prior deployment.
+   No DNS change is needed when replacing a deployment on the same Vercel project.
 
-2. Install dependencies
-```bash
-npm install
-```
-
-3. Run the dev server
-```bash
-npm run dev
-```
-
-## Customize Content
-
-Update these files to change site content and config:
-- `src/resources/content.tsx` for profile, home, about, work, and blog data.
-- `src/resources/once-ui.config.ts` for theming, fonts, and SEO defaults.
-- `public/images/og/home.jpg` for the homepage share image.
-- `public/images/` for avatars and project images.
-- `public/documents/` for resume and certificates.
-
-## Blog Posts And Projects
-
-Add new MDX files here:
-- `src/app/blog/posts`
-- `src/app/work/projects`
-
-## Deployment Notes
-
-Set your public site URL in `.env`:
-```bash
-NEXT_PUBLIC_BASE_URL=https://www.arihantdalai.in
-```
-
-This value is used for Open Graph images, schema metadata, and the sitemap.
-
-## Scripts
-
-```bash
-npm run dev
-npm run build
-npm run start
-```
-
-## License
-
-See `LICENSE` for details.
+The canonical domain is `https://www.arihantdalai.in`. The build includes a sitemap, crawler hints,
+a social sharing image, and a 404 page. The old About, Blog and Work routes remain available.
+Change the canonical domain and sitemap if deploying this site permanently to a different domain.
