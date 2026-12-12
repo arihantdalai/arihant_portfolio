@@ -11,6 +11,7 @@
   const light = viewport.querySelector('.light-scene');
   const cue = document.querySelector('.cinema-tools .scroll-cue');
   const media = matchMedia('(prefers-reduced-motion: reduce)');
+  const shortLandscape = matchMedia('(max-height: 490px) and (orientation: landscape)');
   const clamp = x => Math.max(0,Math.min(1,x));
   const smooth = (a,b,x) => {const n=clamp((x-a)/(b-a));return n*n*(3-2*n);};
   let enabled = false, raf = 0, lastTab = -1, manual = false;
@@ -113,7 +114,7 @@
   }
   function queue(){if(enabled&&!raf)raf=requestAnimationFrame(draw);}
   function configure(){
-    const next=!media.matches;
+    const next=!media.matches && !shortLandscape.matches;
     const before=track.getBoundingClientRect();
     const wasOn=enabled;
     enabled=next;
@@ -141,5 +142,6 @@
   gallery?.addEventListener('gallery:manual',()=>{manual=true;lastTab=-1;});
   addEventListener('scroll',queue,{passive:true}); addEventListener('resize',queue,{passive:true});
   media.addEventListener?.('change',configure);
+  shortLandscape.addEventListener?.('change',configure);
   configure();
 })();

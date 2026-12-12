@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Arihant Dalai · Writing</title>
+    <link>https://www.arihantdalai.in/blog/</link>
+    <description>Notes on networking, cybersecurity, and what I learn in the lab.</description>
+    <language>en</language>
+    <atom:link href="https://www.arihantdalai.in/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wireless IDS: detecting suspicious Wi-Fi disconnects</title>
+      <link>https://www.arihantdalai.in/work/wireless-intrusion-detection/</link>
+      <guid>https://www.arihantdalai.in/work/wireless-intrusion-detection/</guid>
+      <pubDate>Sun, 22 Mar 2026 00:00:00 GMT</pubDate>
+      <description>How I structured the detector, its dashboard, and the logs it retains.</description>
+    </item>
+    <item>
+      <title>Network monitoring with Prometheus and Grafana</title>
+      <link>https://www.arihantdalai.in/work/network-observability/</link>
+      <guid>https://www.arihantdalai.in/work/network-observability/</guid>
+      <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
+      <description>Why I read interface metrics alongside CPU and memory, and what the lab validated.</description>
+    </item>
+    <item>
+      <title>From a Suricata alert to a Kibana investigation</title>
+      <link>https://www.arihantdalai.in/work/virtual-soc-lab/</link>
+      <guid>https://www.arihantdalai.in/work/virtual-soc-lab/</guid>
+      <pubDate>Thu, 05 Mar 2026 00:00:00 GMT</pubDate>
+      <description>What I checked at each stage of the virtual SOC pipeline.</description>
+    </item>
+    <item>
+      <title>What I learned at Innova Solutions</title>
+      <link>https://www.arihantdalai.in/blog/internship-experience-at-innova-solutions/</link>
+      <guid>https://www.arihantdalai.in/blog/internship-experience-at-innova-solutions/</guid>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 GMT</pubDate>
+      <description>Six weeks of working on Newsletter AI in a full-stack development team.</description>
+    </item>
+    <item>
+      <title>My Google Cybersecurity certification journey</title>
+      <link>https://www.arihantdalai.in/blog/google-cybersecurity-certification-journey/</link>
+      <guid>https://www.arihantdalai.in/blog/google-cybersecurity-certification-journey/</guid>
+      <pubDate>Thu, 20 Jun 2024 00:00:00 GMT</pubDate>
+      <description>How I got started in security and built confidence through hands-on practice.</description>
+    </item>
+  </channel>
+</rss>

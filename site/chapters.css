@@ -70,3 +70,11 @@
 @media(prefers-reduced-motion:reduce){
  .chapter-stage{min-height:0}.chapter-meter,.writing-sheets{display:none}.writing-cover{grid-template-columns:1fr}
 }
+
+.writing-index .note:nth-child(3n+2){--entry-order:1}
+.writing-index .note:nth-child(3n+3){--entry-order:2}
+@media (max-height:490px) and (orientation:landscape){
+  body:not(.case-page) .lunar-disc,body:not(.case-page) .lunar-bloom,body:not(.case-page) .lunar-shadow{width:min(31svh,31vw);top:34%}
+  body:not(.case-page) .lunar-hero{min-height:max(100svh,20rem)}
+  body:not(.case-page) .lunar-copy{padding-top:9.5rem}
+}
